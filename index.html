@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DELICA | Premium Hijab Collection</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,700;1,900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="site-header" id="header">
+        <div class="header-container">
+            <div class="mobile-toggle" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <a href="#home" class="logo">Delica</a>
+            
+            <nav id="nav-menu">
+                <a href="#home">Home</a>
+                <a href="#catalog">Collection</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="wishlist-icon">
+                <a href="wishlist.html">
+                    <i class="far fa-heart"></i>
+                    <span id="like-count">0</span>
+                </a>
+            </div>
+
+            <div class="mobile-toggle" style="display: none;">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-split" id="home">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <span class="tagline">Est. 2025 — Delica</span>
+                    <h2>Elegance in <br>Every Detail.</h2>
+                    <p>Bukan sekadar keindahan, tetapi simbol kekuatan yang anggun. Dengan keyakinan yang kuat, menghadirkan harmoni antara keanggunan dan keteguhan.
+                        <br><br>
+                        <strong>This is DELICA</strong> —
+                        <em>reflection of a strong, confident and classy hijab woman.</em></p>
+                    <div class="hero-cta">
+                        <a href="#catalog" class="btn">Explore Now</a>
+                        <a href="#contact" class="btn btn-outline">Consultation <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper">
+                    <div class="image-accent"></div>
+                    <img src="images/hero1.png" alt="Delica Fashion">
+                </div>
+            </div>
+        </section>
+
+        <section class="section bg-white" id="collection">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Our Signature</h2>
+                    <div class="line"></div>
+                    <p>Koleksi terbaik Delica yang menghadirkan perpaduan sempurna antara kenyamanan material dan estetika motif yang eksklusif.</p>
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                    <div style="text-align: center; padding: 20px;">
+                        <h3 style="margin-bottom: 15px;">The Signature Voal</h3>
+                        <p style="color: var(--text-light); margin-bottom: 20px;">Sentuhan lembut material Paris Premium dengan motif eksklusif yang memancarkan kesan anggun.</p>
+                        <a href="#catalog" class="btn-text">Lihat Koleksi</a>
+                    </div>
+                    <div style="text-align: center; padding: 20px;">
+                        <h3 style="margin-bottom: 15px;">Modern Pashmina</h3>
+                        <p style="color: var(--text-light); margin-bottom: 20px;">Material Airflow yang ringan, adem, dan mudah dibentuk. Definisi praktis untuk tampilan modis sehari-hari.</p>
+                        <a href="#catalog" class="btn-text">Lihat Koleksi</a>
+                    </div>
+                    <div style="text-align: center; padding: 20px;">
+                        <h3 style="margin-bottom: 15px;">Daily Essentials</h3>
+                        <p style="color: var(--text-light); margin-bottom: 20px;">Inner hijab dengan desain ergonomis yang menjamin kenyamanan maksimal tanpa rasa tertekan sepanjang hari.</p>
+                        <a href="#catalog" class="btn-text">Lihat Koleksi</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section bg-light" id="about">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>About Delica</h2>
+                    <div class="line"></div>
+                    <p>Dedikasi penuh dalam menghadirkan standar kualitas tertinggi, memastikan setiap helai hijab memberikan kenyamanan dan rasa percaya diri di setiap momen.</p>
+                </div>
+
+                <div class="about-split">
+                    <div class="about-video">
+                        <video id="aboutVideo" loop playsinline controls>
+                            <source src="videos/about-1.mov" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+
+                        <div class="video-switch">
+                            <button class="active" onclick="changeVideo(this, 'videos/about-1.mov')">01</button>
+                            <button onclick="changeVideo(this, 'videos/about-2.mov')">02</button>
+                        </div>
+                    </div>
+
+                    <div class="about-text">
+                        <h3>Defining Modest Elegance</h3>
+                        <p>Delica bukan sekadar brand fashion; kami adalah rumah bagi wanita yang percaya bahwa kesederhanaan adalah kemewahan. Kami hanya memilih material terbaik, seperti Paris Premium dan Pashmina Airflow yang adem serta nyaman untuk hijab sehari-hari yang praktis namun tetap elegan.</p>
+                        <p>Fokus utama kami adalah kenyamanan Anda. Itulah mengapa setiap produk, termasuk Ciput Basic kami, dibuat dengan desain ergonomis yang menyerap keringat dan tidak panas, memberikan Anda kepercayaan diri penuh di setiap langkah.</p>
+                        
+                        <a href="https://instagram.com/official.delica/" class="about-highlight">Learn Our Process</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section coming-soon" id="upcoming">
+            <div class="section-container">
+                <div class="coming-wrapper">
+                    
+                    <div class="coming-text">
+                        <h2>The Essence <br>Collection</h2>
+                        <p>
+                            Eksplorasi gaya sehari-hari yang mendefinisikan ulang makna kenyamanan. 
+                            Menggabungkan kelembutan <strong>Paris Premium</strong> dengan fleksibilitas 
+                            <strong>Pashmina Airflow</strong>, koleksi ini dirancang untuk wanita dinamis 
+                            yang ingin tetap tampil anggun tanpa ribet.
+                        </p>
+                        <p>
+                            Setiap motifnya adalah simbol kepercayaan diri, hadir dalam palet warna bumi 
+                            yang hangat untuk melengkapi setiap langkah perjalananmu.
+                        </p>
+                        <div class="hero-cta">
+                            <a href="https://wa.me/62895410782070" class="btn">Join the Waitlist</a>
+                            <a class="btn-text" style="margin-left: 15px;">Stay Tuned</a>
+                        </div>
+                    </div>
+
+                    <div class="coming-image">
+                        <img src="images/coming-soon.png" alt="Upcoming Collection">
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="section product-highlight" id="highlight">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>The Essentials</h2>
+                    <div class="line"></div>
+                    <p>Kunci kenyamanan hijab sempurna berawal dari pemilihan inner yang tepat. Fondasi terbaik untuk tampilan yang rapi sepanjang hari.</p>
+                </div>
+
+                <div class="highlight-wrapper">
+                    <div class="highlight-container">
+                        <img src="images/delica-collection.png" alt="Collection Highlight" class="highlight-image">
+                        
+                        <div class="highlight-info"> 
+                            <h3>Ciput Basic Series</h3>
+                            <p>Didesain secara ergonomis untuk menyesuaikan bentuk kepala, memberikan kenyamanan ekstra tanpa rasa tertekan. 
+                                Menggunakan material premium yang adem dan menyerap keringat, hadir dengan pilihan warna bumi yang 
+                                mudah dipadukan dengan koleksi hijab favoritmu.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section ootd" id="ootd">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Style Inspirations</h2>
+                    <div class="line"></div>
+                    <p>Dari kantor hingga akhir pekan, temukan inspirasi gaya dari para <i>Delicans</i> yang memadukan kenyamanan pashmina dan keanggunan voal motif untuk tampilan harian yang tak terlupakan.</p>
+                </div>
+
+                <div class="ootd-grid">
+                    <div class="ootd-card">
+                        <img src="images/ootd-1.png" alt="Style 1">
+                        <div class="ootd-overlay">
+                            <span>Your Daily Hijab — Stylish & Comfy</span>
+                        </div>
+                    </div>
+
+                    <div class="ootd-card">
+                        <img src="images/ootd-2.png" alt="Style 2">
+                        <div class="ootd-overlay">
+                            <span>Hijab on Job — Voal Motif Series</span>
+                        </div>
+                    </div>
+
+                    <div class="ootd-card">
+                        <img src="images/ootd-3.png" alt="Style 3">
+                        <div class="ootd-overlay">
+                            <span>Complete The Look — Outfit Inspiration</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ootd-cta">
+                    <a href="https://instagram.com/official.delica" target="_blank" class="btn-text">
+                        Explore More on Instagram <i class="fab fa-instagram" style="margin-left: 10px;"></i>
+                    </a>
+                </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <section class="section bg-white" id="catalog">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>The Collection</h2>
+                    <div class="line"></div>
+                    <p>Pilihan terbaik untuk melengkapi gaya harian Anda dengan sentuhan material premium dan palet warna abadi.</p>
+                </div>
+
+                <div class="produk-list">
+                    
+                    <div class="card">
+                        <div class="img-placeholder">
+                            <img src="images/square-1.png" alt="Square Voal Rose Gray">
+                        </div>
+                        <h3>Square Voal Rose Gray</h3>
+                        <div class="price">Rp 45.000</div>
+
+                        <div class="card-action">
+                            <button class="icon-btn order-btn" data-name="Square Voal Rose Gray" data-price="Rp 45.000">
+                                <i class="fas fa-shopping-bag"></i> Order Now
+                            </button>
+                            <button class="icon-btn like-btn">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="img-placeholder">
+                            <img src="images/square-2.png" alt="Square Voal Padma">
+                        </div>
+                        <h3>Square Voal Padma</h3>
+                        <div class="price">Rp 45.000</div>
+
+                        <div class="card-action">
+                            <button class="icon-btn order-btn" data-name="Square Voal Padma" data-price="Rp 45.000">
+                                <i class="fas fa-shopping-bag"></i> Order Now
+                            </button>
+                            <button class="icon-btn like-btn">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="img-placeholder">
+                            <img src="images/square-3.png" alt="Square Voal Orlena">
+                        </div>
+                        <h3>Square Voal Orlena</h3>
+                        <div class="price">Rp 45.000</div>
+
+                        <div class="card-action">
+                            <button class="icon-btn order-btn" data-name="Square Voal Orlena" data-price="Rp 45.000">
+                                <i class="fas fa-shopping-bag"></i> Order Now
+                            </button>
+                            <button class="icon-btn like-btn">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="img-placeholder">
+                            <img src="images/1.png" alt="Pashmina Maroon">
+                        </div>
+                        <h3>Pashmina Maroon</h3>
+                        <div class="price">Rp 45.000</div>
+
+                        <div class="card-action">
+                            <button class="icon-btn order-btn" data-name="Pashmina Maroon" data-price="Rp 45.000">
+                                <i class="fas fa-shopping-bag"></i> Order Now
+                            </button>
+                            <button class="icon-btn like-btn">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="img-placeholder">
+                            <img src="images/2.png" alt="Pashmina Sand">
+                        </div>
+                        <h3>Pashmina Sand</h3>
+                        <div class="price">Rp 45.000</div>
+
+                        <div class="card-action">
+                            <button class="icon-btn order-btn" data-name="Pashmina Sand" data-price="Rp 45.000">
+                                <i class="fas fa-shopping-bag"></i> Order Now
+                            </button>
+                            <button class="icon-btn like-btn">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="img-placeholder">
+                            <img src="images/3.png" alt="Pashmina Creamy">
+                        </div>
+                        <h3>Pashmina Creamy</h3>
+                        <div class="price">Rp 45.000</div>
+
+                        <div class="card-action">
+                            <button class="icon-btn order-btn" data-name="Pashmina Creamy" data-price="Rp 45.000">
+                                <i class="fas fa-shopping-bag"></i> Order Now
+                            </button>
+                            <button class="icon-btn like-btn">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div style="text-align: center; margin-top: 60px;">
+                    <a href="all-catalog.html" class="btn">View All Catalog</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <section class="section customer-review" id="reviews">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Voices of Delica</h2>
+                    <div class="line"></div>
+                    <p>Kepuasan Anda adalah standar tertinggi kami. Berikut adalah pengalaman mereka bersama koleksi kami.</p>
+                </div>
+
+                <div class="review-slider">
+                    <button class="review-btn" onclick="prevReview()" aria-label="Previous Review">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+
+                    <div class="review-card" id="reviewContainer">
+                        <div id="reviewStars" class="review-stars"></div>
+
+                        <a href="#" id="reviewUser" class="review-username" target="_blank">@username</a>
+                        <p id="reviewText" class="review-text">
+                            "Review text goes here."
+                        </p>
+                    </div>
+
+                    <button class="review-btn" onclick="nextReview()" aria-label="Next Review">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section tentang" id="thankyou">
+            <div class="section-container">
+
+                <div class="section-header">
+                    <h2>Thank You</h2>
+                    <div class="line"></div>
+                </div>
+                
+                <div class="tentang-text">
+                    Dear <strong>DELICANS</strong>, we truly appreciate your support and trust 
+                    in our hijab collection. Every hijab is crafted with love, and your satisfaction 
+                    is our priority. Thank you for being part of our journey
+                    <span class="heart-inline">
+                        <i class="fas fa-heart heart-icon"></i>
+                    </span>
+                </div>
+
+            </div>
+        </section>
+
+        <footer id="contact">
+        <div class="footer-container">
+            <div class="footer-brand">Delica</div>
+            <p class="footer-tagline" style="text-align: center;">
+                Elevating your modesty with premium quality and timeless elegance. 
+                Join the Delicans journey.
+            </p>
+
+            <nav class="footer-nav">
+                <a href="#home" class="footer-link">Home</a>
+                <a href="#catalog" class="footer-link">Collections</a>
+                <a href="#about" class="footer-link">Heritage</a>
+                <a href="#reviews" class="footer-link">Reviews</a>
+                <a href="#collection" class="footer-link">Our Philosophy</a>
+                <a href="#ootd" class="footer-link">Style</a>
+            </nav>
+
+            <div class="social-mini">
+                <a href="https://instagram.com/official.delica/" class="footer-social-link">INSTAGRAM</a>
+                <a href="https://tiktok.com//@official.delica" class="footer-social-link">TIKTOK</a>
+                <a href="https://wa.me/62895410782070" class="footer-social-link">WHATSAPP</a>
+            </div>
+
+            <div class="copyright">
+                &copy; 2026 Delica Official. All Rights Reserved. Crafted for Elegance.
+            </div>
+        </div>
+    </footer>
+    </main>
+
+    <script>
+        function changeVideo(btn, videoSrc) {
+            const video = document.getElementById('aboutVideo');
+            const buttons = document.querySelectorAll('.video-switch button');
+
+            // 1. Ubah source video
+            video.src = videoSrc;
+
+            // 2. Muat ulang video baru tanpa memutarnya (Auto Play OFF)
+            video.load(); 
+            // video.play(); <--- Bagian ini dihapus atau dikomentari agar tidak jalan sendiri
+
+            // 3. Reset dan set class active pada button
+            buttons.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+        }
+
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('.site-header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const modal = document.getElementById('productModal');
+            const closeModal = document.querySelector('.close-modal');
+            const likeBtnModal = document.querySelector('.like-btn-modal');
+            const countDisplay = document.getElementById('like-count');
+
+            // --- 1. FUNGSI UPDATE NOTIFIKASI ---
+            function updateLikeCount() {
+                const wishlist = JSON.parse(localStorage.getItem('delica_wishlist')) || [];
+                if (countDisplay) countDisplay.innerText = wishlist.length;
+            }
+
+            // --- 2. FUNGSI SINKRONISASI VISUAL (INTI MASALAH) ---
+            function syncVisualLike(productName, isActive) {
+                const targetName = productName.trim().toLowerCase();
+
+                // Cari semua card di katalog
+                document.querySelectorAll('.card').forEach(card => {
+                    const cardTitle = card.querySelector('h3').innerText.trim().toLowerCase();
+                    
+                    if (cardTitle === targetName) {
+                        const btns = card.querySelectorAll('.like-btn, .like-btn-mobile');
+                        btns.forEach(btn => {
+                            btn.classList.toggle('active', isActive);
+                            const icon = btn.querySelector('i');
+                            if (icon) {
+                                if (isActive) icon.classList.replace('far', 'fas');
+                                else icon.classList.replace('fas', 'far');
+                            }
+                        });
+                    }
+                });
+
+                // Cari tombol di dalam Modal (jika modal lagi kebuka)
+                const modalTitleEl = document.getElementById('modalTitle');
+                if (modalTitleEl && modalTitleEl.innerText.trim().toLowerCase() === targetName) {
+                    likeBtnModal.classList.toggle('active', isActive);
+                    const modalIcon = likeBtnModal.querySelector('i');
+                    if (modalIcon) {
+                        if (isActive) modalIcon.classList.replace('far', 'fas');
+                        else modalIcon.classList.replace('fas', 'far');
+                    }
+                }
+            }
+
+            // --- 3. LOGIKA BUKA MODAL ---
+            const clickableElements = document.querySelectorAll('.img-placeholder, .card h3');
+            clickableElements.forEach(el => {
+                el.addEventListener('click', (e) => {
+                    // Biar ga bentrok kalo klik tombol like di luar
+                    if (e.target.closest('.like-btn, .like-btn-mobile')) return;
+
+                    const card = el.closest('.card');
+                    const title = card.querySelector('h3').innerText;
+                    const price = card.querySelector('.price').innerText;
+                    const imgSrc = card.querySelector('img').src;
+                    
+                    // Cek status like dari localStorage langsung biar akurat
+                    const wishlist = JSON.parse(localStorage.getItem('delica_wishlist')) || [];
+                    const isCurrentlyLiked = wishlist.some(p => p.name.trim().toLowerCase() === title.trim().toLowerCase());
+
+                    // Isi Data
+                    document.getElementById('modalTitle').innerText = title;
+                    document.getElementById('modalPrice').innerText = price;
+                    document.getElementById('modalImg').src = imgSrc;
+
+                    // Buka Modal dulu baru sinkron warna
+                    modal.style.display = 'block';
+                    document.body.style.overflow = 'hidden';
+                    
+                    // Paksa sinkron warna tombol modal
+                    syncVisualLike(title, isCurrentlyLiked);
+                });
+            });
+
+            // --- 4. LOGIKA KLIK GLOBAL (LIKE & ORDER) ---
+            document.addEventListener('click', (e) => {
+                const likeBtn = e.target.closest('.like-btn, .like-btn-mobile, .like-btn-modal');
+                
+                if (likeBtn) {
+                    e.preventDefault();
+                    e.stopPropagation();
+
+                    let name, price, img;
+                    
+                    if (likeBtn.classList.contains('like-btn-modal')) {
+                        name = document.getElementById('modalTitle').innerText;
+                        price = document.getElementById('modalPrice').innerText;
+                        img = document.getElementById('modalImg').src;
+                    } else {
+                        const card = likeBtn.closest('.card');
+                        name = card.querySelector('h3').innerText;
+                        price = card.querySelector('.price').innerText;
+                        img = card.querySelector('img').src;
+                    }
+
+                    let wishlist = JSON.parse(localStorage.getItem('delica_wishlist')) || [];
+                    const isNowActive = !likeBtn.classList.contains('active');
+
+                    if (isNowActive) {
+                        if (!wishlist.some(p => p.name.trim().toLowerCase() === name.trim().toLowerCase())) {
+                            wishlist.push({ name: name.trim(), price: price.trim(), image: img });
+                        }
+                    } else {
+                        wishlist = wishlist.filter(p => p.name.trim().toLowerCase() !== name.trim().toLowerCase());
+                    }
+
+                    localStorage.setItem('delica_wishlist', JSON.stringify(wishlist));
+                    
+                    // JALANKAN SINKRONISASI
+                    syncVisualLike(name, isNowActive);
+                    updateLikeCount();
+                }
+
+                // --- LOGIKA WA (Format Pesan Sesuai Sebelumnya) ---
+                const orderBtn = e.target.closest('.order-btn, .order-btn-mobile, .order-btn-modal');
+                if (orderBtn) {
+                    e.preventDefault();
+                    
+                    let rawName, price;
+
+                    // Ambil data dari Modal jika tombol modal yang diklik
+                    if (orderBtn.classList.contains('order-btn-modal')) {
+                        rawName = document.getElementById('modalTitle').textContent;
+                        price = document.getElementById('modalPrice').innerText;
+                    } 
+                    // Ambil data dari Card jika tombol katalog yang diklik
+                    else {
+                        const card = orderBtn.closest('.card');
+                        rawName = orderBtn.getAttribute('data-name') || card.querySelector('h3').textContent;
+                        price = orderBtn.getAttribute('data-price') || card.querySelector('.price').innerText;
+                    }
+
+                    const name = rawName.trim().toLowerCase().split(' ').map(word => 
+                        word.charAt(0).toUpperCase() + word.slice(1)
+                    ).join(' ');
+
+                    // Nomor WhatsApp Admin
+                    const adminNumber = "62895410782070"; 
+                    
+                    // Format Pesan (Sama seperti sebelumnya)
+                    const text = `Halo Admin Delica,\n\nSaya ingin memesan produk berikut:\n\n*Produk:* ${name}\n*Harga:* ${price}\n\nMohon informasi ketersediaan stoknya. Terima kasih!`;
+                    
+                    // Buka WhatsApp
+                    const encodedText = encodeURIComponent(text);
+                    window.open(`https://wa.me/${adminNumber}?text=${encodedText}`, '_blank');
+                }
+            });
+
+            // --- 5. TUTUP MODAL ---
+            const closeActions = () => {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            };
+            if (closeModal) closeModal.onclick = closeActions;
+            window.onclick = (e) => { if (e.target == modal) closeActions(); };
+
+            // --- 6. INIT ---
+            updateLikeCount();
+            const saved = JSON.parse(localStorage.getItem('delica_wishlist')) || [];
+            saved.forEach(p => syncVisualLike(p.name, true));
+        });
+
+        const reviews = [
+            { user: "@megg.atart", link: "https://instagram.com/megg.atart", text: "Kerudungnya adem dan seflowly ituu 🖤", stars: 5 },
+            { user: "@fmalechoco", link: "https://instagram.com/fmalechoco", text: "Senyaman itu memang, jadi harus punya berbagai macam koleksinya.", stars: 5 },
+            { user: "@neni_febriyanti", link: "https://instagram.com/neni_febriyanti", text: "Hijab affordable & ternyaman.", stars: 5 },
+            { user: "@davinaop_", link: "https://instagram.com/davinaop_", text: "Sumpah bagus banget motifnya, adem dan ga bikin gerah sama sekali 🫶🏻", stars: 5 },
+            { user: "@syftr.nf", link: "https://instagram.com/syftr.nf", text: "Tanpa jarum pentul udah stay, cakep powwlll!", stars: 5 },
+            { user: "@zahviera.knit", link: "https://instagram.com/zahviera.knit", text: "Lebaran dengan scarf baru dari DELICA 🧕🫰🏻", stars: 5 },
+            { user: "@rosdianirani", link: "https://instagram.com/rosdianirani", text: "Enak hijabnya, gak kusut meskipun gak disetrika.", stars: 5 },
+            { user: "@sw3ttybuny", link: "https://instagram.com/sw3ttybuny", text: "Cantik bgtt 😍", stars: 5 },
+            { user: "@widuriptra", link: "https://instagram.com/widuriptra", text: "Pake kerudung dari DELICA biar girly yaw 🩷", stars: 5 },
+            { user: "@tarisaanurrayuu_", link: "https://instagram.com/tarisaanurrayuu_", text: "Lebaran kedua masih pake DELICA, lope bangettt 🥰", stars: 5 },
+            { user: "@yunita_amelia", link: "https://instagram.com/yunita_amelia", text: "Lebaran ke-3 pake kerudungnya dari DELICA ✨", stars: 5 }
+        ];
+
+        let currentReview = 0;
+
+        function renderReview() {
+            const userEl = document.getElementById("reviewUser");
+            const textEl = document.getElementById("reviewText");
+            const starsEl = document.getElementById("reviewStars");
+            const container = document.getElementById("reviewContainer");
+
+            // Efek fade out
+            container.classList.add("fade-out");
+
+            setTimeout(() => {
+                const data = reviews[currentReview];
+
+                // Render Bintang
+                let starHtml = "";
+                for (let i = 0; i < 5; i++) {
+                    if (i < data.stars) {
+                        starHtml += '<i class="fas fa-star"></i> '; // Bintang penuh
+                    } else {
+                        starHtml += '<i class="far fa-star"></i> '; // Bintang kosong (jika ada rating < 5)
+                    }
+                }
+                starsEl.innerHTML = starHtml;
+                
+                userEl.textContent = data.user;
+                textEl.textContent = `"${data.text}"`;
+
+                if (data.link) {
+                    userEl.href = data.link;
+                    userEl.style.pointerEvents = "auto";
+                    userEl.style.opacity = "1";
+                } else {
+                    userEl.href = "#";
+                    userEl.style.pointerEvents = "none";
+                    userEl.style.opacity = "0.7"; // Pembeda jika bukan link
+                }
+
+                // Efek fade in
+                container.classList.remove("fade-out");
+            }, 400); // Sesuaikan dengan durasi CSS
+        }
+
+        function nextReview() {
+            currentReview = (currentReview + 1) % reviews.length;
+            renderReview();
+        }
+
+        function prevReview() {
+            currentReview = (currentReview - 1 + reviews.length) % reviews.length;
+            renderReview();
+        }
+
+        // Inisialisasi awal
+        document.addEventListener("DOMContentLoaded", renderReview);
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const hamburger = document.getElementById('hamburger');
+            const navMenu = document.getElementById('nav-menu');
+            const body = document.body;
+
+            // Toggle Menu
+            hamburger.addEventListener('click', () => {
+                hamburger.classList.toggle('active');
+                navMenu.classList.toggle('active');
+                body.classList.toggle('menu-open');
+            });
+
+            // Close menu when clicking links
+            document.querySelectorAll('nav-menua').forEach(link => {
+                link.addEventListener('click', () => {
+                    hamburger.classList.remove('active');
+                    navMenu.classList.remove('active');
+                    body.classList.remove('menu-open');
+                });
+            });
+
+            // Efek Header Scrolled (Tambahan untuk class scrolled lu)
+            window.addEventListener('scroll', () => {
+                const header = document.getElementById('header');
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+        });
+    </script>
+
+    <div class="social-icons-floating">
+        <a href="https://instagram.com/official.delica/" target="_blank" data-label="Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://tiktok.com//@official.delica" target="_blank" data-label="TikTok">
+            <i class="fab fa-tiktok"></i>
+        </a>
+        <a href="https://wa.me/62895410782070" target="_blank" data-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-img">
+                    <img id="modalImg" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalTitle"></h2>
+                    <p class="modal-price" id="modalPrice"></p>
+                    <div class="modal-desc">
+                        <h4>Deskripsi Produk:</h4>
+                        <p>Material premium yang sangat lembut, mudah dibentuk, dan tidak licin. Cocok untuk penggunaan harian maupun acara formal dengan pilihan warna abadi.</p>
+                        <ul>
+                            <li>Bahan: Voal Premium / Ceruty</li>
+                            <li>Ukuran: 115 x 115 cm / 175 x 75 cm</li>
+                            <li>Finishing: Lasercut / Jahit Tepi</li>
+                        </ul>
+                    </div>
+                    <div class="modal-action">
+                        <button class="btn-full order-btn-modal">Order via WhatsApp</button>
+                        <button class="icon-btn like-btn-modal">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

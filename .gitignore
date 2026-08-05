@@ -1,0 +1,61 @@
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# =========================
+# JetBrains IDE
+# =========================
+.idea/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Environment
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# =========================
+# Cache
+# =========================
+.cache/
+.cache-loader/
+
+# =========================
+# Build Output (jika nanti ada)
+# =========================
+dist/
+build/
+
+# =========================
+# Dependency folders (jika nanti menggunakan npm)
+# =========================
+node_modules/
+
+videos/
+*.mov

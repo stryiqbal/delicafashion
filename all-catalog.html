@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalog | Delica Official</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="all-catalog.css"> 
+</head>
+<body>
+
+    <header class="site-header" id="header">
+        <div class="header-container">
+            <div class="mobile-toggle" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <a href="index.html" class="logo">Delica</a>
+
+            <nav id="nav-menu">
+                <a href="index.html#home">Home</a>
+                <a href="index.html#catalog">Collection</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
+
+            <div class="wishlist-icon">
+                <a href="wishlist.html">
+                    <i class="far fa-heart"></i>
+                    <span id="like-count">0</span>
+                </a>
+            </div>
+
+            <div class="mobile-toggle" style="display: none;">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section bg-white">
+            <div class="section-container">
+
+                <div style="margin-bottom: 40px;">
+                    <a href="index.html#catalog" class="btn-text">
+                        <i class="fas fa-long-arrow-alt-left" style="margin-right: 8px;"></i> Kembali
+                    </a>
+                </div>
+                
+                <div class="section-header">
+                    <h2>The Curated Gallery</h2>
+                    <div class="line"></div>
+                    <p>Menghadirkan harmoni antara kenyamanan material premium dan estetika modesty yang abadi.</p>
+                </div>
+
+                <div class="catalog-controls">
+                    <div class="search-wrapper">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="searchInput" placeholder="Cari warna atau model... (Contoh: Rose, Black)">
+                    </div>
+
+                    <div class="filter-group">
+                        <select class="select-custom" id="categoryFilter">
+                            <option value="all">Semua Kategori</option>
+                            <option value="pashmina">Pashmina</option>
+                            <option value="voal">Voal</option>
+                        </select>
+                        
+                        <select class="select-custom" id="sortFilter">
+                            <option value="newest">Terbaru</option>
+                            <option value="price-low">Harga Terendah</option>
+                            <option value="price-high">Harga Tertinggi</option>
+                        </select>
+                    </div>
+                    <div class="result-count">
+                        Menampilkan <span id="item-count">0</span> Produk
+                    </div>
+                </div>
+
+                <div class="category-divider" id="section-pashmina">
+                    <h3>Pashmina</h3>
+                </div>
+                <div id="grid-pashmina" class="produk-list"></div>
+
+                <div class="category-divider" id="section-voal">
+                    <h3>Voal Motif</h3>
+                </div>
+                <div id="grid-voal" class="produk-list"></div>
+            </div>
+        </section>
+
+        <footer id="contact">
+            <div class="footer-container">
+                <div class="footer-brand">Delica</div>
+                <p class="footer-tagline" style="text-align: center;">
+                    Elevating your modesty with premium quality and timeless elegance. 
+                    Join the Delicans journey.
+                </p>
+
+                <nav class="footer-nav">
+                    <a href="index.html#home" class="footer-link">Home</a>
+                    <a href="index.html#catalog" class="footer-link">Collections</a>
+                    <a href="index.html#about" class="footer-link">Heritage</a>
+                    <a href="index.html#reviews" class="footer-link">Reviews</a>
+                    <a href="index.html#collection" class="footer-link">Our Philosophy</a>
+                    <a href="index.html#ootd" class="footer-link">Style</a>
+                </nav>
+
+                <div class="social-mini">
+                    <a href="https://instagram.com/official.delica/" class="footer-social-link">INSTAGRAM</a>
+                    <a href="https://tiktok.com//@official.delica" class="footer-social-link">TIKTOK</a>
+                    <a href="https://wa.me/62895410782070" class="footer-social-link">WHATSAPP</a>
+                </div>
+
+                <div class="copyright">
+                    &copy; 2026 Delica Official. All Rights Reserved. Crafted for Elegance.</div>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-img">
+                    <img id="modalImg" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalTitle"></h2>
+                    <p class="modal-price" id="modalPrice"></p>
+                    <div class="modal-desc">
+                        <h4>Deskripsi Produk:</h4>
+                        <p>Material premium yang sangat lembut, mudah dibentuk, dan tidak licin. Cocok untuk penggunaan harian maupun acara formal dengan pilihan warna abadi.</p>
+                        <ul>
+                            <li>Bahan: Voal Premium / Ceruty</li>
+                            <li>Ukuran: 115 x 115 cm / 175 x 75 cm</li>
+                            <li>Finishing: Lasercut / Jahit Tepi</li>
+                        </ul>
+                    </div>
+                    <div class="modal-action">
+                        <button class="btn-full order-btn-modal">Order via WhatsApp</button>
+                        <button class="icon-btn like-btn-modal">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 1. DATA PRODUK
+        const products = [
+            { name: "Square Voal Rose Gray", price: "Rp 45.000", image: "images/square-1.png", category: "voal" },
+            { name: "Square Voal Padma", price: "Rp 45.000", image: "images/square-2.png", category: "voal" },
+            { name: "Square Voal Orlena", price: "Rp 45.000", image: "images/square-3.png", category: "voal" },
+            { name: "Square Voal Shona", price: "Rp 45.000", image: "images/square-4.png", category: "voal" },
+            { name: "Square Voal Waffle", price: "Rp 45.000", image: "images/square-5.png", category: "voal" },
+            { name: "Square Voal Ortus", price: "Rp 45.000", image: "images/square-6.png", category: "voal" },
+            { name: "Square Voal Marilys", price: "Rp 45.000", image: "images/square-7.png", category: "voal" },
+            { name: "Square Voal Hopy", price: "Rp 45.000", image: "images/square-8.png", category: "voal" },
+            { name: "Square Voal Ursa", price: "Rp 45.000", image: "images/square-9.png", category: "voal" },
+            { name: "Square Voal Calamus", price: "Rp 45.000", image: "images/square-10.png", category: "voal" },
+            { name: "Square Voal Evergreen", price: "Rp 45.000", image: "images/square-11.png", category: "voal" },
+            { name: "Square Voal Bloomun", price: "Rp 45.000", image: "images/square-12.png", category: "voal" },
+            { name: "Square Voal Zalea", price: "Rp 45.000", image: "images/square-13.png", category: "voal" },
+            { name: "Square Voal Pink Wishper", price: "Rp 45.000", image: "images/square-14.png", category: "voal" },
+            { name: "Square Voal Choco Soga", price: "Rp 45.000", image: "images/square-15.png", category: "voal" },
+            { name: "Square Voal Kanzakura", price: "Rp 45.000", image: "images/square-16.png", category: "voal" },
+            { name: "Square Voal Niger Lux", price: "Rp 45.000", image: "images/square-17.png", category: "voal" },
+            { name: "Square Voal Rich Black", price: "Rp 45.000", image: "images/square-18.png", category: "voal" },
+            { name: "Square Voal Zulu", price: "Rp 45.000", image: "images/square-19.png", category: "voal" },
+            { name: "Pashmina Maroon", price: "Rp 45.000", image: "images/1.png", category: "pashmina" },
+            { name: "Pashmina Sand", price: "Rp 45.000", image: "images/2.png", category: "pashmina" },
+            { name: "Pashmina Creamy", price: "Rp 45.000", image: "images/3.png", category: "pashmina" },
+            { name: "Pashmina Black", price: "Rp 45.000", image: "images/4.png", category: "pashmina" },
+            { name: "Pashmina Milo", price: "Rp 45.000", image: "images/5.png", category: "pashmina" },
+            { name: "Pashmina Latte", price: "Rp 45.000", image: "images/6.png", category: "pashmina" },
+            { name: "Pashmina Coffe", price: "Rp 45.000", image: "images/7.png", category: "pashmina" },
+            { name: "Pashmina Milky", price: "Rp 45.000", image: "images/8.png", category: "pashmina" }
+        ];
+
+        // 2. FUNGSI UTAMA RENDER KATALOG
+        function renderCatalog() {
+            const gridPashmina = document.getElementById('grid-pashmina');
+            const gridVoal = document.getElementById('grid-voal');
+            const secPashmina = document.getElementById('section-pashmina');
+            const secVoal = document.getElementById('section-voal');
+            
+            const categoryFilter = document.getElementById('categoryFilter').value;
+            const sort = document.getElementById('sortFilter').value;
+            const keyword = document.getElementById('searchInput').value.toLowerCase(); 
+
+            // Filter Kata Kunci
+            let filtered = products.filter(p => p.name.toLowerCase().includes(keyword));
+
+            // Filter Kategori (Dropdown)
+            if (categoryFilter !== 'all') {
+                filtered = filtered.filter(p => p.category === categoryFilter);
+            }
+
+            // Sorting
+            if (sort === 'price-low') filtered.sort((a, b) => parseInt(a.price.replace(/\D/g,'')) - parseInt(b.price.replace(/\D/g,'')));
+            if (sort === 'price-high') filtered.sort((a, b) => parseInt(b.price.replace(/\D/g,'')) - parseInt(a.price.replace(/\D/g,'')));
+
+            // Reset Grid
+            gridPashmina.innerHTML = '';
+            gridVoal.innerHTML = '';
+
+            // Hapus pesan "Tidak Ditemukan" jika ada
+            const existingNoRes = document.getElementById('no-result-container');
+            if (existingNoRes) existingNoRes.remove();
+
+            // Distribusi Produk
+            filtered.forEach(p => {
+                const cardHTML = `
+                    <div class="card">
+                        <div class="img-placeholder">
+                            <img src="${p.image}" alt="${p.name}">
+                        </div>
+                        <h3>${p.name}</h3>
+                        <div class="price">${p.price}</div>
+                        <div class="card-action">
+                            <button class="icon-btn order-btn">
+                                <i class="fab fa-whatsapp"></i> Order
+                            </button>
+                            <button class="icon-btn like-btn">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                `;
+                if (p.category === 'pashmina') gridPashmina.innerHTML += cardHTML;
+                if (p.category === 'voal') gridVoal.innerHTML += cardHTML;
+            });
+
+            // Update Count
+            const totalShown = filtered.length;
+            document.getElementById('item-count').innerText = totalShown;
+
+            // Kontrol Visibilitas Section & Pesan Kosong
+            if (totalShown === 0) {
+                secPashmina.style.display = 'none';
+                secVoal.style.display = 'none';
+                gridPashmina.style.display = 'block'; 
+                secPashmina.style.display = 'block';
+                secPashmina.querySelector('h3').style.display = 'none';
+                gridPashmina.innerHTML = `
+                    <div id="no-result-container" style="grid-column: 1 / -1; text-align: center; padding: 60px 20px;">
+                        <div style="font-size: 50px; color: #ddd; margin-bottom: 20px;"><i class="fas fa-search"></i></div>
+                        <h3 style="color: #555;">Produk Tidak Ditemukan</h3>
+                        <p style="color: #888;">Maaf, tidak ada hasil untuk "${keyword}"</p>
+                    </div>`;
+            } else {
+                const pashminaAda = gridPashmina.children.length > 0;
+                const voalAda = gridVoal.children.length > 0;
+                secPashmina.style.display = pashminaAda ? 'block' : 'none';
+                gridPashmina.style.display = pashminaAda ? 'grid' : 'none';
+
+                // Jika tidak ada voal, hilangkan section-nya SEPENUHNYA
+                secVoal.style.display = voalAda ? 'block' : 'none';
+                gridVoal.style.display = voalAda ? 'grid' : 'none';
+
+                // Pastikan judul H3 muncul kembali jika sebelumnya sempat "Produk Tidak Ditemukan"
+                secPashmina.querySelector('h3').style.display = 'block';
+            }
+
+            // Sync Wishlist (Sering terlupakan setelah render ulang)
+            const saved = JSON.parse(localStorage.getItem('delica_wishlist')) || [];
+            saved.forEach(p => syncVisualLike(p.name, true));
+        }
+
+        // 3. FUNGSI SINKRONISASI LIKE
+        function syncVisualLike(productName, isActive) {
+            const targetName = productName.trim().toLowerCase();
+            document.querySelectorAll('.card').forEach(card => {
+                const cardTitle = card.querySelector('h3').innerText.trim().toLowerCase();
+                if (cardTitle === targetName) {
+                    const btn = card.querySelector('.like-btn');
+                    if (btn) {
+                        btn.classList.toggle('active', isActive);
+                        const icon = btn.querySelector('i');
+                        if (isActive) icon.classList.replace('far', 'fas');
+                        else icon.classList.replace('fas', 'far');
+                    }
+                }
+            });
+        }
+
+        // 4. INISIALISASI SEMUA EVENT
+        document.addEventListener('DOMContentLoaded', () => {
+            // Jalankan Katalog Pertama Kali
+            renderCatalog();
+
+            // LISTENERS UNTUK FILTER & SEARCH
+            document.getElementById('searchInput').addEventListener('input', renderCatalog);
+            document.getElementById('categoryFilter').addEventListener('change', renderCatalog);
+            document.getElementById('sortFilter').addEventListener('change', renderCatalog);
+
+            // MENU MOBILE
+            const hamburger = document.getElementById('hamburger');
+            const navMenu = document.getElementById('nav-menu');
+            hamburger.addEventListener('click', () => {
+                hamburger.classList.toggle('active');
+                navMenu.classList.toggle('active');
+                document.body.classList.toggle('menu-open');
+            });
+
+            window.addEventListener('scroll', () => {
+                const header = document.getElementById('header');
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+
+            // MODAL & WISHLIST LOGIC
+            const modal = document.getElementById('productModal');
+            const countDisplay = document.getElementById('like-count');
+
+            function updateLikeCount() {
+                const wishlist = JSON.parse(localStorage.getItem('delica_wishlist')) || [];
+                if (countDisplay) countDisplay.innerText = wishlist.length;
+            }
+
+            // KLIK GLOBAL (Event Delegation)
+            document.addEventListener('click', (e) => {
+                // Buka Modal (Klik gambar/judul)
+                if (e.target.closest('.img-placeholder') || e.target.tagName === 'H3' && e.target.closest('.card')) {
+                    const card = e.target.closest('.card');
+                    const title = card.querySelector('h3').innerText;
+                    const price = card.querySelector('.price').innerText;
+                    const imgSrc = card.querySelector('img').src;
+
+                    document.getElementById('modalTitle').innerText = title;
+                    document.getElementById('modalPrice').innerText = price;
+                    document.getElementById('modalImg').src = imgSrc;
+                    
+                    const wishlist = JSON.parse(localStorage.getItem('delica_wishlist')) || [];
+                    const isLiked = wishlist.some(p => p.name === title);
+                    
+                    const modalLikeBtn = document.querySelector('.like-btn-modal');
+                    modalLikeBtn.classList.toggle('active', isLiked);
+                    modalLikeBtn.querySelector('i').className = isLiked ? 'fas fa-heart' : 'far fa-heart';
+
+                    modal.style.display = 'block';
+                    document.body.style.overflow = 'hidden';
+                }
+
+                // Like Button
+                const likeBtn = e.target.closest('.like-btn, .like-btn-modal');
+                if (likeBtn) {
+                    const isModal = likeBtn.classList.contains('like-btn-modal');
+                    const name = isModal ? document.getElementById('modalTitle').innerText : likeBtn.closest('.card').querySelector('h3').innerText;
+                    const price = isModal ? document.getElementById('modalPrice').innerText : likeBtn.closest('.card').querySelector('.price').innerText;
+                    const img = isModal ? document.getElementById('modalImg').src : likeBtn.closest('.card').querySelector('img').src;
+
+                    let wishlist = JSON.parse(localStorage.getItem('delica_wishlist')) || [];
+                    const exists = wishlist.findIndex(p => p.name === name);
+
+                    if (exists === -1) {
+                        wishlist.push({ name, price, image: img });
+                        syncVisualLike(name, true);
+                        if (isModal) {
+                            likeBtn.classList.add('active');
+                            likeBtn.querySelector('i').className = 'fas fa-heart';
+                        }
+                    } else {
+                        wishlist.splice(exists, 1);
+                        syncVisualLike(name, false);
+                        if (isModal) {
+                            likeBtn.classList.remove('active');
+                            likeBtn.querySelector('i').className = 'far fa-heart';
+                        }
+                    }
+                    localStorage.setItem('delica_wishlist', JSON.stringify(wishlist));
+                    updateLikeCount();
+                }
+
+                // WhatsApp Order
+                const orderBtn = e.target.closest('.order-btn, .order-btn-modal');
+                if (orderBtn) {
+                    const isModal = orderBtn.classList.contains('order-btn-modal');
+                    const name = isModal ? document.getElementById('modalTitle').innerText : orderBtn.closest('.card').querySelector('h3').innerText;
+                    const price = isModal ? document.getElementById('modalPrice').innerText : orderBtn.closest('.card').querySelector('.price').innerText;
+                    
+                    const text = `Halo Admin Delica,\n\nSaya ingin memesan produk berikut:\n\n*Produk:* ${name}\n*Harga:* ${price}\n\nMohon informasi stoknya. Terima kasih!`;
+                    window.open(`https://wa.me/62895410782070?text=${encodeURIComponent(text)}`, '_blank');
+                }
+
+                // Tutup Modal
+                if (e.target.classList.contains('close-modal') || e.target === modal) {
+                    modal.style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                }
+            });
+
+            updateLikeCount();
+        });
+    </script>
+
+    <div class="social-icons-floating">
+        <a href="https://instagram.com/official.delica/" target="_blank" data-label="Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://tiktok.com//@official.delica" target="_blank" data-label="TikTok">
+            <i class="fab fa-tiktok"></i>
+        </a>
+        <a href="https://wa.me/62895410782070" target="_blank" data-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+</body>
+</html>

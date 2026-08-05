@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Wishlist | Delica Collection</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="wishlist.css"> 
+</head>
+<body>
+
+    <header class="site-header" id="header">
+        <div class="header-container">
+            <div class="mobile-toggle" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <a href="index.html" class="logo">Delica</a>
+            
+            <nav id="nav-menu">
+                <a href="index.html#home">Home</a>
+                <a href="index.html#catalog">Collection</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
+
+            <div class="wishlist-icon">
+                <a href="wishlist.html">
+                    <i class="far fa-heart"></i>
+                    <span id="like-count">0</span>
+                </a>
+            </div>
+
+            <div class="mobile-toggle" style="display: none;">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="section bg-white">
+            <div class="section-container">
+            
+                <div style="margin-bottom: 40px;">
+                    <a href="index.html#catalog" class="btn-text">
+                        <i class="fas fa-long-arrow-alt-left" style="margin-right: 8px;"></i> Kembali
+                    </a>
+                </div>
+
+                <div class="section-header">
+                    <h2>The Wishlist</h2>
+                    <div class="line"></div>
+                    <p>Kurasi pribadi dari koleksi terbaik Delica. Pilihan yang lahir dari apresiasi terhadap kualitas premium.</p>
+                </div>
+
+                <div class="controls-wishlist" id="controls">
+                    <div class="search-wishlist">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="wishlistSearch" placeholder="Cari di wishlist Anda...">
+                    </div>
+                    <div class="filter-wishlist">
+                        <select id="categoryFilter">
+                            <option value="all">Semua Koleksi</option>
+                            <option value="pashmina">Pashmina</option>
+                            <option value="voal">Voal</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="wishlist-grid" class="produk-list"></div>
+
+                <div id="no-search-results" class="empty-state" style="display: none; text-align: center; padding: 60px 0;">
+                    <i class="fas fa-search" style="font-size: 40px; color: #ddd; margin-bottom: 15px;"></i>
+                    <p style="color: var(--text-light);">Produk yang Anda cari tidak ada di daftar favorit.</p>
+                </div>
+
+                <div id="empty-msg" class="empty-state" style="display: none; text-align: center; padding: 100px 0;">
+                    <i class="far fa-heart" style="font-size: 50px; color: var(--brand-base); margin-bottom: 20px;"></i>
+                    <h2 style="margin-bottom: 15px;">Wishlist Kosong</h2>
+                    <p style="margin-bottom: 30px;">Anda belum menyimpan produk apapun ke daftar favorit.</p>
+                    <a href="index.html#catalog" class="btn">Lihat Koleksi Kami</a>
+                </div>
+            </div>
+        </section>
+
+        <footer id="contact">
+        <div class="footer-container">
+            <div class="footer-brand">Delica</div>
+            <p class="footer-tagline" style="text-align: center;">
+                Elevating your modesty with premium quality and timeless elegance. 
+                Join the Delicans journey.
+            </p>
+
+            <nav class="footer-nav">
+                <a href="index.html#home" class="footer-link">Home</a>
+                <a href="index.html#catalog" class="footer-link">Collections</a>
+                <a href="index.html#about" class="footer-link">Heritage</a>
+                <a href="index.html#reviews" class="footer-link">Reviews</a>
+                <a href="index.html#collection" class="footer-link">Our Philosophy</a>
+                <a href="index.html#ootd" class="footer-link">Style</a>
+            </nav>
+
+            <div class="social-mini">
+                <a href="https://instagram.com/official.delica/" class="footer-social-link">INSTAGRAM</a>
+                <a href="https://tiktok.com//@official.delica" class="footer-social-link">TIKTOK</a>
+                <a href="https://wa.me/62895410782070" class="footer-social-link">WHATSAPP</a>
+            </div>
+
+            <div class="copyright">
+                &copy; 2026 Delica Official. All Rights Reserved. Crafted for Elegance.
+            </div>
+        </div>
+    </footer>
+    </main>
+
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-img">
+                    <img id="modalImg" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalTitle"></h2>
+                    <p class="modal-price" id="modalPrice"></p>
+                    <div class="modal-desc">
+                        <h4>Spesifikasi Produk</h4>
+                        <p id="modalDesc"></p>
+                        <ul style="margin-top: 15px; list-style: none;">
+                            <li><i class="fas fa-check" style="color: var(--brand-accent); font-size: 10px; margin-right: 8px;"></i> Material Premium Grade A</li>
+                            <li><i class="fas fa-check" style="color: var(--brand-accent); font-size: 10px; margin-right: 8px;"></i> Finishing Jahit Tepi Rapih</li>
+                            <li><i class="fas fa-check" style="color: var(--brand-accent); font-size: 10px; margin-right: 8px;"></i> Mudah Dibentuk & Tegak di Dahi</li>
+                        </ul>
+                    </div>
+                    <div class="modal-action">
+                        <button id="modalOrderBtn" class="btn-full order-btn-modal">
+                            <i class="fab fa-whatsapp"></i> Order Sekarang
+                        </button>
+                        <button id="modalDeleteBtn" class="icon-btn like-btn-modal" title="Hapus dari Favorit">
+                            <i class="fas fa-trash-alt"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const hamburger = document.getElementById('hamburger');
+            const navMenu = document.getElementById('nav-menu');
+            const body = document.body;
+
+            // Toggle Menu
+            hamburger.addEventListener('click', () => {
+                hamburger.classList.toggle('active');
+                navMenu.classList.toggle('active');
+                body.classList.toggle('menu-open');
+            });
+
+            // Close menu when clicking links
+            document.querySelectorAll('nav-menua').forEach(link => {
+                link.addEventListener('click', () => {
+                    hamburger.classList.remove('active');
+                    navMenu.classList.remove('active');
+                    body.classList.remove('menu-open');
+                });
+            });
+
+            // Efek Header Scrolled (Tambahan untuk class scrolled lu)
+            window.addEventListener('scroll', () => {
+                const header = document.getElementById('header');
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+        });
+        
+        document.addEventListener('DOMContentLoaded', () => {
+            const grid = document.getElementById('wishlist-grid');
+            const emptyMsg = document.getElementById('empty-msg');
+            const searchInput = document.getElementById('wishlistSearch');
+            const categoryFilter = document.getElementById('categoryFilter');
+            const controls = document.getElementById('controls');
+            const countBadge = document.getElementById('like-count');
+            const modal = document.getElementById('productModal');
+
+            function render() {
+                let wishlist = JSON.parse(localStorage.getItem('delica_wishlist')) || [];
+                const search = searchInput.value.toLowerCase();
+                const category = categoryFilter.value;
+                const noResultsMsg = document.getElementById('no-search-results');
+
+                countBadge.innerText = wishlist.length;
+                grid.innerHTML = '';
+
+                if (wishlist.length === 0) {
+                    emptyMsg.style.display = 'block';
+                    controls.style.display = 'none';
+                    noResultsMsg.style.display = 'none';
+                    return;
+                }
+
+                emptyMsg.style.display = 'none';
+                controls.style.display = 'flex';
+
+                const filtered = wishlist.filter(p => {
+                    const matchesSearch = p.name.toLowerCase().includes(search);
+                    let matchesCat = true;
+                    if (category === 'pashmina') matchesCat = p.name.toLowerCase().includes('pashmina');
+                    else if (category === 'voal') matchesCat = p.name.toLowerCase().includes('voal');
+                    return matchesSearch && matchesCat;
+                });
+
+                if (filtered.length === 0) {
+                    noResultsMsg.style.display = 'block';
+                } else {
+                    noResultsMsg.style.display = 'none';
+
+                    filtered.forEach(p => {
+                        const card = document.createElement('div');
+                        card.className = 'card';
+                        card.innerHTML = `
+                            <div class="img-placeholder" onclick="openDetail('${p.name}', '${p.price}', '${p.image}')">
+                                <img src="${p.image}" alt="${p.name}">
+                            </div>
+                            <h3 onclick="openDetail('${p.name}', '${p.price}', '${p.image}')">${p.name}</h3>
+                            <div class="price">${p.price}</div>
+                            <div class="card-action">
+                                <button class="icon-btn order-btn" onclick="orderWA('${p.name}', '${p.price}')">
+                                    <i class="fab fa-whatsapp"></i> Order
+                                </button>
+                                <button class="icon-btn like-btn" onclick="removeFromWishlist('${p.name}')">
+                                    <i class="fas fa-trash-alt"></i>
+                                </button>
+                            </div>
+                        `;
+                        grid.appendChild(card);
+                    });
+                }
+            }
+
+            window.openDetail = (name, price, img) => {
+
+                const formattedName = name.toLowerCase().split(' ').map(word => 
+                    word.charAt(0).toUpperCase() + word.slice(1)
+                ).join(' ');
+
+                document.getElementById('modalTitle').innerText = name;
+                document.getElementById('modalPrice').innerText = price;
+                document.getElementById('modalImg').src = img;
+                document.getElementById('modalDesc').innerText = `Koleksi ${name} dari Delica hadir untuk menyempurnakan penampilan Anda dengan sentuhan material premium yang nyaman digunakan sepanjang hari.`;
+                modal.style.display = "block";
+                document.body.style.overflow = "hidden";
+                
+                document.getElementById('modalOrderBtn').onclick = () => orderWA(name, price);
+                document.getElementById('modalDeleteBtn').onclick = () => {
+                    removeFromWishlist(name);
+                };
+            };
+
+            function closeModal() {
+                modal.style.display = "none";
+                document.body.style.overflow = "auto";
+            }
+
+            document.querySelector('.close-modal').onclick = closeModal;
+            window.onclick = (e) => { if(e.target == modal) closeModal(); };
+
+            // Fungsi Helper untuk memanggil Modal Konfirmasi Custom
+            function showCustomConfirm(productName) {
+                return new Promise((resolve) => {
+                    const confirmModal = document.getElementById('customConfirm');
+                    const confirmMsg = document.getElementById('confirmMessage');
+                    const okBtn = document.getElementById('confirmOk');
+                    const cancelBtn = document.getElementById('confirmCancel');
+
+                    // Format nama agar tidak kapital semua (Title Case)
+                    const formattedName = productName.toLowerCase().split(' ').map(word => 
+                        word.charAt(0).toUpperCase() + word.slice(1)
+                    ).join(' ');
+
+                    confirmMsg.innerText = `Apakah Anda yakin ingin menghapus "${formattedName}" dari koleksi favorit?`;
+                    confirmModal.style.display = 'block';
+
+                    // Jika klik OK
+                    okBtn.onclick = () => {
+                        confirmModal.style.display = 'none';
+                        resolve(true);
+                    };
+
+                    // Jika klik Batal
+                    cancelBtn.onclick = () => {
+                        confirmModal.style.display = 'none';
+                        resolve(false);
+                    };
+
+                    // Jika klik di luar modal
+                    window.onclick = (e) => {
+                        if (e.target == confirmModal) {
+                            confirmModal.style.display = 'none';
+                            resolve(false);
+                        }
+                    };
+                });
+            }
+
+            // Update fungsi removeFromWishlist menjadi Async
+            window.removeFromWishlist = async (name) => {
+                const konfirmasi = await showCustomConfirm(name);
+                
+                if (konfirmasi) {
+                    let wishlist = JSON.parse(localStorage.getItem('delica_wishlist')) || [];
+                    wishlist = wishlist.filter(p => p.name !== name);
+                    localStorage.setItem('delica_wishlist', JSON.stringify(wishlist));
+                    
+                    render(); // Render ulang grid
+                    
+                    // Tutup modal detail jika sedang terbuka
+                    const detailModal = document.getElementById('productModal');
+                    if (detailModal) detailModal.style.display = "none";
+                    document.body.style.overflow = "auto";
+                }
+            };
+
+            window.orderWA = (name, price) => {
+                const formattedName = name.toLowerCase().split(' ').map(word => 
+                    word.charAt(0).toUpperCase() + word.slice(1)
+                ).join(' ');
+
+                const text = `Halo Admin Delica,\n\nSaya tertarik memesan produk dari Wishlist saya:\n\n*Produk:* ${formattedName}\n*Harga:* ${price}\n\nApakah stok masih tersedia?`;
+                window.open(`https://wa.me/62895410782070?text=${encodeURIComponent(text)}`, '_blank');
+            };
+
+            searchInput.addEventListener('input', render);
+            categoryFilter.addEventListener('change', render);
+            render();
+        });
+    </script>
+
+    <div class="social-icons-floating">
+        <a href="https://instagram.com/official.delica/" target="_blank" data-label="Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://tiktok.com//@official.delica" target="_blank" data-label="TikTok">
+            <i class="fab fa-tiktok"></i>
+        </a>
+        <a href="https://wa.me/62895410782070" target="_blank" data-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <div id="customConfirm" class="modal">
+        <div class="modal-content" style="max-width: 400px; text-align: center;">
+            <div class="modal-info" style="padding: 30px;">
+                <i class="fas fa-exclamation-circle" style="color: var(--brand-accent); font-size: 30px; margin-bottom: 20px;"></i>
+                <h2 id="confirmTitle" style="font-size: 18px; margin-bottom: 10px;">Hapus Produk?</h2>
+                <p id="confirmMessage" style="font-size: 14px; color: var(--text-light); margin-bottom: 30px;"></p>
+                
+                <div style="display: flex; gap: 10px;">
+                    <button id="confirmCancel" class="icon-btn" style="flex: 1; height: 45px; font-size: 10px; font-weight: 700; text-transform: uppercase;">Batal</button>
+                    <button id="confirmOk" class="btn" style="flex: 1; padding: 0; height: 45px; font-size: 10px;">Hapus</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
